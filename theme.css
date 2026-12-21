@@ -1,0 +1,11 @@
+:root{--accent:#77d1ff}.replay{grid-template-columns:minmax(0,1.6fr) minmax(320px,1fr);align-items:start}
+.chart svg{width:100%;margin-top:12px}.cursor{width:97%;margin:6px 2% 12px}
+.snapshot{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;color:var(--sub)}
+.snapshot b{color:var(--ink);font-family:var(--mono);font-size:18px}
+.planner h3{margin-top:14px}.planner .between h3{margin:0}.planner button{padding:6px 11px}
+.planner p{font-size:13px}.staff{display:grid;grid-template-columns:1fr 63px 63px;gap:10px;align-items:center;margin:8px 0}
+.staff input{width:63px;padding:5px 7px}.staff>div,.adjust>div{overflow-wrap:anywhere}.staff span,.adjust span{display:block;color:var(--sub);font-size:12px}
+.adjust{display:flex;justify-content:space-between;align-items:center;gap:15px;border-top:1px solid var(--edge);padding:5px 0}
+.planner .primary{width:100%;margin-top:7px}.jobs td{min-width:116px}
+@media(max-width:960px){.replay{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:440px){.staff{grid-template-columns:minmax(0,1fr) 55px 55px}.snapshot{font-size:13px}.snapshot b{font-size:14px}}

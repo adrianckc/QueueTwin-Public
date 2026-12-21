@@ -1,0 +1,766 @@
+{
+  "case_id": "DESK-902",
+  "profile": "qradar",
+  "shifts": [
+    {
+      "id": "Day",
+      "start": "2026-12-01T08:00:00Z",
+      "end": "2026-12-01T12:00:00Z",
+      "l1": 3,
+      "l2": 1
+    },
+    {
+      "id": "Swing",
+      "start": "2026-12-01T12:00:00Z",
+      "end": "2026-12-01T16:00:00Z",
+      "l1": 2,
+      "l2": 1
+    },
+    {
+      "id": "Night",
+      "start": "2026-12-01T16:00:00Z",
+      "end": "2026-12-01T20:00:00Z",
+      "l1": 2,
+      "l2": 1
+    }
+  ],
+  "alerts": [
+    {
+      "id": "Q001",
+      "time": "2026-12-01T08:00:00Z",
+      "severity": "critical",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q002",
+      "time": "2026-12-01T08:09:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q003",
+      "time": "2026-12-01T08:17:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q004",
+      "time": "2026-12-01T08:24:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q005",
+      "time": "2026-12-01T08:33:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 8,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q006",
+      "time": "2026-12-01T08:41:00Z",
+      "severity": "high",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q007",
+      "time": "2026-12-01T08:48:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q008",
+      "time": "2026-12-01T08:57:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q009",
+      "time": "2026-12-01T09:05:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q010",
+      "time": "2026-12-01T09:12:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 8,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q011",
+      "time": "2026-12-01T09:21:00Z",
+      "severity": "high",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q012",
+      "time": "2026-12-01T09:29:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q013",
+      "time": "2026-12-01T09:36:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q014",
+      "time": "2026-12-01T09:45:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q015",
+      "time": "2026-12-01T09:53:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 8,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q016",
+      "time": "2026-12-01T10:00:00Z",
+      "severity": "high",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q017",
+      "time": "2026-12-01T10:09:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q018",
+      "time": "2026-12-01T10:17:00Z",
+      "severity": "critical",
+      "rule": "mail",
+      "minutes": 9,
+      "l2_minutes": 23
+    },
+    {
+      "id": "Q019",
+      "time": "2026-12-01T10:24:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q020",
+      "time": "2026-12-01T10:33:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 8,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q021",
+      "time": "2026-12-01T10:41:00Z",
+      "severity": "high",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q022",
+      "time": "2026-12-01T10:48:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q023",
+      "time": "2026-12-01T10:57:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q024",
+      "time": "2026-12-01T11:05:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q025",
+      "time": "2026-12-01T11:12:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 8,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q026",
+      "time": "2026-12-01T11:21:00Z",
+      "severity": "high",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q027",
+      "time": "2026-12-01T11:29:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q028",
+      "time": "2026-12-01T11:36:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q029",
+      "time": "2026-12-01T11:45:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q030",
+      "time": "2026-12-01T11:53:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 8,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q031",
+      "time": "2026-12-01T12:00:00Z",
+      "severity": "high",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q032",
+      "time": "2026-12-01T12:09:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q033",
+      "time": "2026-12-01T12:17:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q034",
+      "time": "2026-12-01T12:24:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q035",
+      "time": "2026-12-01T12:33:00Z",
+      "severity": "critical",
+      "rule": "mail",
+      "minutes": 8,
+      "l2_minutes": 23
+    },
+    {
+      "id": "Q036",
+      "time": "2026-12-01T12:41:00Z",
+      "severity": "high",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q037",
+      "time": "2026-12-01T12:48:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q038",
+      "time": "2026-12-01T12:57:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q039",
+      "time": "2026-12-01T13:05:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q040",
+      "time": "2026-12-01T13:12:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 8,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q041",
+      "time": "2026-12-01T13:21:00Z",
+      "severity": "high",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q042",
+      "time": "2026-12-01T13:29:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q043",
+      "time": "2026-12-01T13:36:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q044",
+      "time": "2026-12-01T13:45:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q045",
+      "time": "2026-12-01T13:53:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 8,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q046",
+      "time": "2026-12-01T14:00:00Z",
+      "severity": "high",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q047",
+      "time": "2026-12-01T14:09:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q048",
+      "time": "2026-12-01T14:17:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q049",
+      "time": "2026-12-01T14:24:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q050",
+      "time": "2026-12-01T14:33:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 8,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q051",
+      "time": "2026-12-01T14:41:00Z",
+      "severity": "high",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q052",
+      "time": "2026-12-01T14:48:00Z",
+      "severity": "critical",
+      "rule": "network",
+      "minutes": 18,
+      "l2_minutes": 23
+    },
+    {
+      "id": "Q053",
+      "time": "2026-12-01T14:57:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q054",
+      "time": "2026-12-01T15:05:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q055",
+      "time": "2026-12-01T15:12:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 8,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q056",
+      "time": "2026-12-01T15:21:00Z",
+      "severity": "high",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q057",
+      "time": "2026-12-01T15:29:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q058",
+      "time": "2026-12-01T15:36:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q059",
+      "time": "2026-12-01T15:45:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q060",
+      "time": "2026-12-01T15:53:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 8,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q061",
+      "time": "2026-12-01T16:00:00Z",
+      "severity": "high",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q062",
+      "time": "2026-12-01T16:09:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q063",
+      "time": "2026-12-01T16:17:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q064",
+      "time": "2026-12-01T16:24:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q065",
+      "time": "2026-12-01T16:33:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 8,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q066",
+      "time": "2026-12-01T16:41:00Z",
+      "severity": "high",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q067",
+      "time": "2026-12-01T16:48:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q068",
+      "time": "2026-12-01T16:57:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q069",
+      "time": "2026-12-01T17:05:00Z",
+      "severity": "critical",
+      "rule": "mail",
+      "minutes": 14,
+      "l2_minutes": 23
+    },
+    {
+      "id": "Q070",
+      "time": "2026-12-01T17:12:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 8,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q071",
+      "time": "2026-12-01T17:21:00Z",
+      "severity": "high",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q072",
+      "time": "2026-12-01T17:29:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q073",
+      "time": "2026-12-01T17:36:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q074",
+      "time": "2026-12-01T17:45:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q075",
+      "time": "2026-12-01T17:53:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 8,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q076",
+      "time": "2026-12-01T18:00:00Z",
+      "severity": "high",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q077",
+      "time": "2026-12-01T18:09:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q078",
+      "time": "2026-12-01T18:17:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q079",
+      "time": "2026-12-01T18:24:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q080",
+      "time": "2026-12-01T18:33:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 8,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q081",
+      "time": "2026-12-01T18:41:00Z",
+      "severity": "high",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q082",
+      "time": "2026-12-01T18:48:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q083",
+      "time": "2026-12-01T18:57:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q084",
+      "time": "2026-12-01T19:05:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q085",
+      "time": "2026-12-01T19:12:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 8,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q086",
+      "time": "2026-12-01T19:21:00Z",
+      "severity": "critical",
+      "rule": "identity",
+      "minutes": 12,
+      "l2_minutes": 22
+    },
+    {
+      "id": "Q087",
+      "time": "2026-12-01T19:29:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 18,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q088",
+      "time": "2026-12-01T19:36:00Z",
+      "severity": "low",
+      "rule": "network",
+      "minutes": 9,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q089",
+      "time": "2026-12-01T19:45:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 14,
+      "l2_minutes": 0
+    },
+    {
+      "id": "Q090",
+      "time": "2026-12-01T19:53:00Z",
+      "severity": "medium",
+      "rule": "mail",
+      "minutes": 8,
+      "l2_minutes": 0
+    }
+  ],
+  "sla_minutes": {
+    "critical": 45,
+    "high": 60,
+    "medium": 90,
+    "low": 180
+  },
+  "scenario": {
+    "staffing": {
+      "Night": {
+        "l1": 2,
+        "l2": 0
+      }
+    },
+    "changes": []
+  },
+  "target_breach_percent": 5,
+  "target_backlog": 5
+}
