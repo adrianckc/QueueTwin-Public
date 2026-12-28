@@ -1,4 +1,4 @@
-# QueueTwin · 人手與積壓試算
+# QueueTwin · v1.1.0 · 人手與積壓試算
 
 [English overview](README.md) · [English technical guide](docs/TECHNICAL.md) · [八個工具的示範及截圖](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md)
 
@@ -102,4 +102,4 @@ python app.py
 編譯 native library，啟用 Rust 後若無法載入，亦不會靜默切換引擎。
 
 詳見 [引擎選擇、測試及還原](docs/SCHEDULER.md) 及 [版本紀錄](CHANGELOG.md)。
-PDF 及截圖為 v1.0.0 的歷史示例，HTML 範例及實際輸出已更新至 v1.1.0。
+中英文 HTML、PDF 及截圖均為 v1.1.0 的合成示例。

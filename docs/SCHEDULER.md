@@ -101,6 +101,21 @@ serialized result. Warm alternating 9-run median:
 Peak working set at cap was 113.1/114.3/111.7 MiB (original/optimized/Rust),
 not evidence of a meaningful memory advantage. This was not HTTP, browser, or
 PDF time and not a cross-platform performance result. The tested stable wrapper
-adds additional result checks; do not assume identical timings. Re-measure locally
-with `python benchmark_scheduler.py` after building Rust; record the toolchain
+adds additional result checks; do not assume identical timings.
+
+A separate Windows 11 x64, Python 3.14.0 / Rust 1.101.0 candidate measurement
+with the extra wrapper checks and the same method gave:
+
+| Workload | Original Python | Optimized Python | Rust | Rust speedup |
+|---|---:|---:|---:|---:|
+| 90 to 114 alerts | 4.218 ms | 3.122 ms | 2.349 ms | 1.80x |
+| 2,000 to 3,000 alerts | 95.097 ms | 71.839 ms | 51.605 ms | 1.84x |
+| 10,000 to 20,000 alerts, 96 shifts | 458.750 ms | 336.258 ms | 278.776 ms | 1.65x |
+
+[Raw candidate benchmark](benchmarks/windows-v1.1.0.json) includes samples, exact result
+hashes, and memory observations. Candidate source commit is recorded there; subsequent
+changes refresh docs and synthetic previews only. Single-machine observation, not fully
+isolated from other host activity (initial workload overlapped synthetic browser smoke).
+No meaningful memory advantage is established; no performance guarantee. Re-measure
+locally with `python benchmark_scheduler.py` after building Rust; record the toolchain
 version and environment with the generated ignored `output/benchmark-results.json`.

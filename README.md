@@ -1,4 +1,4 @@
-# QueueTwin · v1.0
+# QueueTwin · v1.1.0
 
 [繁體中文](README.zh-HK.md) · [Technical guide](docs/TECHNICAL.md) · [All eight tools](https://github.com/adrianckc/SOC-Investigation-Portfolio) · [License](LICENSE)
 
@@ -98,5 +98,4 @@ must be built locally; the app never downloads or builds it at runtime. The
 standard Docker configuration continues to use the original Python backend.
 
 See [scheduler guide and rollback](docs/SCHEDULER.md) and [changelog](CHANGELOG.md).
-The linked PDF and screenshot previews are historical v1.0.0 examples; HTML
-fixtures and live outputs report v1.1.0.
+The English/zh-HK reports and screenshots use the synthetic v1.1.0 example.

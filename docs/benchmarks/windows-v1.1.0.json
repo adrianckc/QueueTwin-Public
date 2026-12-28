@@ -1,0 +1,245 @@
+{
+  "python": "3.14.0",
+  "os": "Windows 11",
+  "machine": "AMD64",
+  "rust": "Rust/Cargo 1.101.0 x86_64-pc-windows-msvc release (LTO)",
+  "method": "Warmed in-process full analysis incl JSON input parse, Pydantic validation, volume expansion, scheduler, aggregation/ledger and JSON output. Alternating rotations with 9 reps; 3 fresh-process peak working set runs per backend incl interpreter/harness. No HTTP/PDF/UI time.",
+  "cases": {
+    "public-example": {
+      "baseline_arrivals": 90,
+      "scenario_arrivals": 114,
+      "shifts": 3,
+      "output_bytes": 43766,
+      "sha256": "aaddbb22694439631961a69d02a13704df638578013af231b90d677144f9901c",
+      "modes": {
+        "original": {
+          "samples_ms": [
+            4.1891,
+            4.1971,
+            4.5045,
+            4.2417,
+            4.1467,
+            4.2468,
+            4.1615,
+            4.3353,
+            4.2178
+          ],
+          "median_ms": 4.2178,
+          "min_ms": 4.1467,
+          "max_ms": 4.5045,
+          "peak_working_set_bytes": [
+            70668288,
+            70463488,
+            70492160
+          ],
+          "median_peak_working_set_bytes": 70492160,
+          "speedup_vs_original": 1.0
+        },
+        "python": {
+          "samples_ms": [
+            3.1816,
+            3.3491,
+            3.2006,
+            3.0686,
+            3.1341,
+            3.0739,
+            3.0786,
+            3.1071,
+            3.1218
+          ],
+          "median_ms": 3.1218,
+          "min_ms": 3.0686,
+          "max_ms": 3.3491,
+          "peak_working_set_bytes": [
+            70950912,
+            70615040,
+            70479872
+          ],
+          "median_peak_working_set_bytes": 70615040,
+          "speedup_vs_original": 1.3510795054135436
+        },
+        "rust": {
+          "samples_ms": [
+            2.5551,
+            2.3547,
+            2.4968,
+            2.3487,
+            2.3238,
+            2.3283,
+            2.3032,
+            2.3485,
+            2.3168
+          ],
+          "median_ms": 2.3485,
+          "min_ms": 2.3032,
+          "max_ms": 2.5551,
+          "peak_working_set_bytes": [
+            70774784,
+            70582272,
+            70455296
+          ],
+          "median_peak_working_set_bytes": 70582272,
+          "speedup_vs_original": 1.795954864807324
+        }
+      }
+    },
+    "day-scale": {
+      "baseline_arrivals": 2000,
+      "scenario_arrivals": 3000,
+      "shifts": 3,
+      "output_bytes": 829277,
+      "sha256": "a256a908a7b480561ec61c8e73d6bf41141e2b16af55680e9ffe16897bab219a",
+      "modes": {
+        "original": {
+          "samples_ms": [
+            95.0968,
+            97.3374,
+            93.7039,
+            100.2387,
+            93.1866,
+            93.431,
+            100.1503,
+            93.0251,
+            103.7335
+          ],
+          "median_ms": 95.0968,
+          "min_ms": 93.0251,
+          "max_ms": 103.7335,
+          "peak_working_set_bytes": [
+            77082624,
+            77295616,
+            77766656
+          ],
+          "median_peak_working_set_bytes": 77295616,
+          "speedup_vs_original": 1.0
+        },
+        "python": {
+          "samples_ms": [
+            73.6279,
+            75.0025,
+            70.8106,
+            71.8392,
+            70.6808,
+            69.7851,
+            71.0409,
+            72.3915,
+            72.3231
+          ],
+          "median_ms": 71.8392,
+          "min_ms": 69.7851,
+          "max_ms": 75.0025,
+          "peak_working_set_bytes": [
+            77766656,
+            77828096,
+            77623296
+          ],
+          "median_peak_working_set_bytes": 77766656,
+          "speedup_vs_original": 1.3237452532878984
+        },
+        "rust": {
+          "samples_ms": [
+            53.4738,
+            52.897,
+            58.2435,
+            51.0976,
+            51.4252,
+            50.3495,
+            51.6046,
+            50.4516,
+            51.9025
+          ],
+          "median_ms": 51.6046,
+          "min_ms": 50.3495,
+          "max_ms": 58.2435,
+          "peak_working_set_bytes": [
+            77258752,
+            77500416,
+            77123584
+          ],
+          "median_peak_working_set_bytes": 77258752,
+          "speedup_vs_original": 1.8427969599609337
+        }
+      }
+    },
+    "near-cap": {
+      "baseline_arrivals": 10000,
+      "scenario_arrivals": 20000,
+      "shifts": 96,
+      "output_bytes": 4768847,
+      "sha256": "f04e3cf8be26fded1fc7f067318420357c74b3f1160ce65153f9d98fc03c3c5e",
+      "modes": {
+        "original": {
+          "samples_ms": [
+            472.8065,
+            452.2341,
+            456.5379,
+            458.9661,
+            478.471,
+            448.6468,
+            458.7503,
+            454.3724,
+            479.883
+          ],
+          "median_ms": 458.7503,
+          "min_ms": 448.6468,
+          "max_ms": 479.883,
+          "peak_working_set_bytes": [
+            120967168,
+            122691584,
+            120897536
+          ],
+          "median_peak_working_set_bytes": 120967168,
+          "speedup_vs_original": 1.0
+        },
+        "python": {
+          "samples_ms": [
+            349.9882,
+            315.418,
+            336.2578,
+            315.3503,
+            328.1495,
+            354.5448,
+            348.6785,
+            337.4679,
+            316.9157
+          ],
+          "median_ms": 336.2578,
+          "min_ms": 315.3503,
+          "max_ms": 354.5448,
+          "peak_working_set_bytes": [
+            120135680,
+            118652928,
+            119701504
+          ],
+          "median_peak_working_set_bytes": 119701504,
+          "speedup_vs_original": 1.3642815125775523
+        },
+        "rust": {
+          "samples_ms": [
+            286.9649,
+            290.2698,
+            271.3069,
+            284.7869,
+            282.4817,
+            278.7757,
+            278.5516,
+            273.6248,
+            274.9474
+          ],
+          "median_ms": 278.7757,
+          "min_ms": 271.3069,
+          "max_ms": 290.2698,
+          "peak_working_set_bytes": [
+            118792192,
+            118243328,
+            118521856
+          ],
+          "median_peak_working_set_bytes": 118521856,
+          "speedup_vs_original": 1.645589267644203
+        }
+      }
+    }
+  },
+  "tested_commit": "039ed3954552597cfa604ee8f8d287facabb3e2c",
+  "caveat": "Single desktop observation, not isolated from all other host activity; headless synthetic browser smoke overlapped initial workload. No performance guarantee. Timing applies to source in tested commit; subsequent candidate edits refresh documentation and sample artifacts only."
+}
