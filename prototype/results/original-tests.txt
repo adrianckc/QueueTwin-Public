@@ -1,0 +1,42 @@
+test_offline_replay_and_bilingual_reports (test_deployment.DeploymentTest.test_offline_replay_and_bilingual_reports) ... ok
+test_partial_snapshot_never_replaces_table (test_ingest.ImportRoundTrip.test_partial_snapshot_never_replaces_table) ... ok
+test_snapshot_replays_through_every_profile (test_ingest.ImportRoundTrip.test_snapshot_replays_through_every_profile) ... ok
+test_all_twelve_encodings_converge (test_runtime.ExportAdapters.test_all_twelve_encodings_converge) ... ok
+test_ambiguous_or_invalid_input_rejected (test_runtime.ExportAdapters.test_ambiguous_or_invalid_input_rejected) ... ok
+test_csv_and_jsonl_custom_mapping_offsets (test_runtime.ExportAdapters.test_csv_and_jsonl_custom_mapping_offsets) ... ok
+test_partial_exports_flagged (test_runtime.ExportAdapters.test_partial_exports_flagged) ... ok
+test_audience_and_pdf_fallback (test_runtime.Runtime.test_audience_and_pdf_fallback) ... ok
+test_cli_never_overwrites_output (test_runtime.Runtime.test_cli_never_overwrites_output) ... ok
+test_default_no_model_or_network (test_runtime.Runtime.test_default_no_model_or_network) ... ok
+test_examples_are_repeatable_and_standalone (test_runtime.Runtime.test_examples_are_repeatable_and_standalone) ... ok
+test_health_guard_and_nonreflective_errors (test_runtime.Runtime.test_health_guard_and_nonreflective_errors) ... ok
+test_model_cannot_insert_untrusted_content (test_runtime.Runtime.test_model_cannot_insert_untrusted_content) ... ok
+test_report_masks_and_reproduces_each_sample (test_runtime.Runtime.test_report_masks_and_reproduces_each_sample) ... ok
+test_completion_at_boundary_and_horizon (test_simulation.Engine.test_completion_at_boundary_and_horizon) ... ok
+test_day_scale_replay (test_simulation.Engine.test_day_scale_replay) ... ok
+test_end_is_exclusive_for_arrivals (test_simulation.Engine.test_end_is_exclusive_for_arrivals) ... ok
+test_fractional_arrival_and_same_time_ordering (test_simulation.Engine.test_fractional_arrival_and_same_time_ordering) ... ok
+test_independent_minute_simulator (test_simulation.Engine.test_independent_minute_simulator) ... ok
+test_l2_backlog_is_not_completed (test_simulation.Engine.test_l2_backlog_is_not_completed) ... ok
+test_malformed_inputs (test_simulation.Engine.test_malformed_inputs) ... ok
+test_non_preemptive_within_shift (test_simulation.Engine.test_non_preemptive_within_shift) ... ok
+test_reference_workload (test_simulation.Engine.test_reference_workload) ... ok
+test_remove_all_is_not_a_successful_sla (test_simulation.Engine.test_remove_all_is_not_a_successful_sla) ... ok
+test_series_conserves_work (test_simulation.Engine.test_series_conserves_work) ... ok
+test_shift_boundary_preemption_keeps_work (test_simulation.Engine.test_shift_boundary_preemption_keeps_work) ... ok
+test_volume_scaling_is_reproducible (test_simulation.Engine.test_volume_scaling_is_reproducible) ... ok
+test_zero_capacity_and_deadline_equal_cutoff (test_simulation.Engine.test_zero_capacity_and_deadline_equal_cutoff) ... ok
+test_case_round_trip_and_raw_fallback (test_stage_exchange.Exchange.test_case_round_trip_and_raw_fallback) ... ok
+test_cross_scope_swap_and_edited_packet_rejected (test_stage_exchange.Exchange.test_cross_scope_swap_and_edited_packet_rejected) ... ok
+test_duplicate_and_non_finite_fields_rejected_before_export (test_stage_exchange.Exchange.test_duplicate_and_non_finite_fields_rejected_before_export) ... ok
+test_manual_scope_and_input_required (test_stage_exchange.Exchange.test_manual_scope_and_input_required) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 1.865s
+
+OK
+QueueTwin / qradar / 90 rows OK
+QueueTwin / sentinel / 90 rows OK
+QueueTwin / splunk / 90 rows OK
+QueueTwin / elastic / 90 rows OK
+QueueTwin / local AI off / masked en + zh-HK reports OK (PDF checked = False)
