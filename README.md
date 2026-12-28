@@ -87,3 +87,16 @@ python -m unittest -v
 The CLI examples use the environment with dependencies installed. See the [runbook](RUNBOOK.md) for all twelve SIEM presets, custom mappings, the API, masked reports, optional PDF setup, Ollama or another loopback model, and browser checks. Raw JSON and imported cases may contain sensitive values. Keep them outside Git. Reports use scoped aliases and omit user-entered text. Review times, counts and assumptions before sharing.
 
 The tests exercise synthetic exports, including QRadar, Sentinel and Splunk, through import and re-analysis. Confirm field semantics, export completeness and scope independently. This is a single-user local lab.
+
+## Optional scheduling backends (v1.1.0)
+
+The original Python scheduler remains the default. The optimized Python backend is
+available without Rust. An explicit Rust backend is available for repeated, large
+synthetic scenario analysis. Neither mode changes the input schema, validated
+bounds, SLA math, tie-break order or report structure. The optional native library
+must be built locally; the app never downloads or builds it at runtime. The
+standard Docker configuration continues to use the original Python backend.
+
+See [scheduler guide and rollback](docs/SCHEDULER.md) and [changelog](CHANGELOG.md).
+The linked PDF and screenshot previews are historical v1.0.0 examples; HTML
+fixtures and live outputs report v1.1.0.

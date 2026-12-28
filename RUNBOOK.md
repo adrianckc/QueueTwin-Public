@@ -65,3 +65,8 @@ The browser test needs the optional PDF environment. It starts and stops its own
 ## 香港使用提示
 
 先用合成案例試行，再按右上角切換繁體中文和 HKT。匯入前先確認資料屬於同一授權範圍，核對來源時間及欄位。原始 JSON 保留敏感內容。分享前應檢查已遮蔽的中英文報告。預設毋須 AI，所有操作均不會改動外部系統。
+
+## Optional scheduler selection (v1.1.0)
+
+See [scheduler guide](docs/SCHEDULER.md). Default deployment and security
+constraints are unchanged. Use a trusted local source build for Rust only.

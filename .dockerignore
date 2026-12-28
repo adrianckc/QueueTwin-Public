@@ -18,6 +18,7 @@
 !requirements-pdf.txt
 !requirements.txt
 !scope.py
+!scheduler.py
 !stage_exchange.py
 !static/app.css
 !static/app.js

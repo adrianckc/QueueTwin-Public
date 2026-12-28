@@ -80,3 +80,9 @@ Close that shell and restart without `SOC_LOCAL_MODEL` to return to the default.
 Keep raw cases, browser exports and credentials out of Git, public issues and screenshots. A masked report may still contain context. Review every report before sharing.
 
 [Adrian Choy (@adrianckc)](https://github.com/adrianckc) provides the original work under [PolyForm Noncommercial 1.0.0](../LICENSE). Use, modification and sharing are subject to the [license terms](https://polyformproject.org/licenses/noncommercial/1.0.0). When redistributing, pass along the terms or their URL and the [required notice](../NOTICE). Contact the author separately about commercial use. [Third-party notices](../THIRD_PARTY_NOTICES.md) apply to their respective materials.
+
+## Optional schedulers
+
+See [scheduler selection and verification](SCHEDULER.md) for the v1.1.0
+original/optimized Python and optional native boundary. Report contract version
+remains 1; only release metadata changes. The existing default stays Python.

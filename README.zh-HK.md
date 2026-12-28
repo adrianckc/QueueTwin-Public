@@ -93,3 +93,13 @@ python app.py
 請勿將真實個案、匯出檔案、憑證或公司資料加入 Git、公開討論或截圖。即使報告已遮蔽識別資料，分享前仍須核對內容。
 
 作者為 [Adrian Choy（@adrianckc）](https://github.com/adrianckc)。原創部分採用 [PolyForm Noncommercial 1.0.0](LICENSE)。在[條款](https://polyformproject.org/licenses/noncommercial/1.0.0)許可的範圍內，可作非商業使用、修改及分享。轉發時請附上條款或網址，並保留[指定署名](NOTICE)。商業用途請先與作者另議。[第三方內容](THIRD_PARTY_NOTICES.md)沿用各自的授權。
+
+## v1.1.0 排程引擎選擇
+
+預設仍然使用原有 Python 排程引擎，毋須安裝 Rust。可選用經優化的 Python
+引擎，或自行編譯並明確啟用 Rust 加速。輸入格式、SLA 計算、排程順序、
+資料上限及報告結構不變。預設 Docker 配置沿用原有 Python；程式不會自動下載、
+編譯 native library，啟用 Rust 後若無法載入，亦不會靜默切換引擎。
+
+詳見 [引擎選擇、測試及還原](docs/SCHEDULER.md) 及 [版本紀錄](CHANGELOG.md)。
+PDF 及截圖為 v1.0.0 的歷史示例，HTML 範例及實際輸出已更新至 v1.1.0。

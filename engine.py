@@ -9,7 +9,7 @@ from pydantic import Field, StrictInt, model_validator
 from formats import Strict, replace_rows
 from scope import Scope, Key, Time, distinct
 
-NAME, PORT, RELEASE = "QueueTwin", 8770, "1.0.0"
+NAME, PORT, RELEASE = "QueueTwin", 8770, "1.1.0"
 IMPORTS = {
     "alerts": {
         "fields": {
@@ -299,14 +299,117 @@ def simulate(c, rows, scenario=True, extra=(0, 0), details=True):
     return result, ledger
 
 
+def _simulate_fast(c, rows, prepared, backend, extra=(0, 0), details=True):
+    """Keep SLA rounding and all output formatting in Python; only scheduling changes."""
+    from scheduler import python_schedule, rust_schedule
+    horizon, raw_jobs, _ = prepared
+    start = c.shifts[0].start
+    def stamp(t):
+        return None if t < 0 else (start + timedelta(microseconds=t)).isoformat()
+    first, escalated, done, completed, peak, capacity, busy, points = (
+        rust_schedule(prepared, extra, details) if backend == "rust"
+        else python_schedule(prepared, extra, details)
+    )
+    arrival = raw_jobs[::4] if backend == "rust" else [j[0] for j in raw_jobs]
+    series = [
+        dict(time=stamp(t), arrivals=ins, completed=outs, open=ins-outs,
+             l1_wait=l1w, l2_wait=l2w, in_service=service)
+        for t, ins, outs, l1w, l2w, service in points
+    ]
+    waits = sorted(first[i] - arrival[i] for i in range(len(rows)) if first[i] >= 0)
+    states = ("on_time", "late", "overdue", "pending")
+    by_severity = {name: dict.fromkeys(states, 0) for name in LEVELS}
+    totals = Counter()
+    ledger = []
+    max_age = None
+    for i, (row, replica) in enumerate(rows):
+        deadline = arrival[i] + c.sla_minutes[row.severity] * MINUTE
+        if done[i] < 0:
+            state = "overdue" if horizon > deadline else "pending"
+            max_age = max(max_age or 0, horizon - arrival[i])
+        else:
+            state = "late" if done[i] > deadline else "on_time"
+        totals[state] += 1
+        by_severity[row.severity][state] += 1
+        if details:
+            ledger.append(
+                dict(
+                    id=row.id,
+                    replica=replica,
+                    severity=row.severity,
+                    rule=row.rule,
+                    arrived=stamp(arrival[i]),
+                    started=stamp(first[i]),
+                    escalated=stamp(escalated[i]),
+                    completed=stamp(done[i]),
+                    deadline=stamp(deadline),
+                    status=state,
+                    wait_minutes=minutes(first[i] - arrival[i]) if first[i] >= 0 else None,
+                )
+            )
+    breaches = totals["overdue"] + totals["late"]
+    decided = completed + totals["overdue"]
+    backlog = len(rows) - completed
+    passes = bool(
+        decided and breaches * 100 <= c.target_breach_percent * decided and backlog <= c.target_backlog
+    )
+    result = dict(
+        arrivals=len(rows),
+        completed=completed,
+        backlog=backlog,
+        peak_open=peak,
+        started=len(waits),
+        breached=breaches,
+        decided=decided,
+        breach_percent=round(100 * breaches / decided, 2) if decided else None,
+        p95_minutes=minutes(waits[(95 * len(waits) + 99) // 100 - 1]) if waits else None,
+        mean_minutes=minutes(sum(waits) / len(waits)) if waits else None,
+        oldest_minutes=minutes(max_age),
+        stages={
+            k: dict(
+                capacity_minutes=minutes(capacity[i]),
+                busy_minutes=minutes(busy[i]),
+                utilization=round(100 * busy[i] / capacity[i], 2) if capacity[i] else None,
+            )
+            for i, k in enumerate(POOLS)
+        },
+        by_severity=by_severity,
+        states={k: totals[k] for k in states},
+        meets_target=passes,
+        series=series,
+    )
+    return result, ledger
+
+
 def analyze(payload):
+    # Original Python remains the default. Optional modes are operator opt-in.
+    import os
+    return analyze_with_backend(payload, os.environ.get("QUEUETWIN_ENGINE", "original"))
+
+
+def analyze_with_backend(payload, backend):
+    if backend not in ("original", "python", "rust"):
+        raise ValueError("Unknown QueueTwin scheduling backend")
     c = Case.model_validate(payload)
-    a, _ = simulate(c, arrivals(c, False), False)
-    incoming = arrivals(c, True)
-    b, ledger = simulate(c, incoming)
+    baseline_rows = arrivals(c, False)
+    if backend == "original":
+        a, _ = simulate(c, baseline_rows, False)
+        incoming = arrivals(c, True)
+        b, ledger = simulate(c, incoming)
+        def offer(extra):
+            return simulate(c, incoming, extra=extra, details=False)[0]
+    else:
+        from scheduler import prepare
+        base = prepare(c, baseline_rows, False, backend)
+        a, _ = _simulate_fast(c, baseline_rows, base, backend)
+        incoming = arrivals(c, True)
+        prepared = prepare(c, incoming, True, backend)
+        b, ledger = _simulate_fast(c, incoming, prepared, backend)
+        def offer(extra):
+            return _simulate_fast(c, incoming, prepared, backend, extra=extra, details=False)[0]
     offers = []
     for extra in ((0, 0), (1, 0), (0, 1), (1, 1), (2, 0), (0, 2)):
-        stats = b if not any(extra) else simulate(c, incoming, extra=extra, details=False)[0]
+        stats = b if not any(extra) else offer(extra)
         offers.append(
             dict(
                 l1=extra[0],
