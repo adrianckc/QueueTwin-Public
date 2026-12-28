@@ -1,0 +1,11 @@
+test_exact_caps_and_invalid_input (verify_scheduler_prototype.Parity.test_exact_caps_and_invalid_input) ... ok
+test_l2_preemption_ties_and_microseconds (verify_scheduler_prototype.Parity.test_l2_preemption_ties_and_microseconds) ... ok
+test_public_examples_and_day (verify_scheduler_prototype.Parity.test_public_examples_and_day) ... ok
+test_quarter_oracles (verify_scheduler_prototype.Parity.test_quarter_oracles) ... ok
+test_random_volume_staffing (verify_scheduler_prototype.Parity.test_random_volume_staffing) ... ok
+test_zero_capacity_exact_cutoff_and_empty_expansion (verify_scheduler_prototype.Parity.test_zero_capacity_exact_cutoff_and_empty_expansion) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.565s
+
+OK
