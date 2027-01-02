@@ -9,7 +9,7 @@ from pydantic import Field, StrictInt, model_validator
 from formats import Strict, replace_rows
 from scope import Scope, Key, Time, distinct
 
-NAME, PORT, RELEASE = "QueueTwin", 8770, "1.1.0"
+NAME, PORT, RELEASE = "QueueTwin", 8770, "1.1.1"
 IMPORTS = {
     "alerts": {
         "fields": {

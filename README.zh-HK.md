@@ -1,4 +1,4 @@
-# QueueTwin · v1.1.0 · 人手與積壓試算
+# QueueTwin · v1.1.1 · 人手與積壓試算
 
 [English overview](README.md) · [English technical guide](docs/TECHNICAL.md) · [八個工具的示範及截圖](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md)
 

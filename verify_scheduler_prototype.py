@@ -41,7 +41,7 @@ def encoded(x):
 
 def parity(obj):
     report = original.analyze(obj)
-    assert report["release"] == "1.0.0" and engine.RELEASE == "1.1.0"
+    assert report["release"] == "1.0.0" and engine.RELEASE == "1.1.1"
     report["release"] = engine.RELEASE
     gold = encoded(report)
     for backend in ("original", "python", "rust"):
